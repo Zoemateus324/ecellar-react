@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { MapPin, Phone, Mail, Clock, Send, CheckCircle } from 'lucide-react';
+import SEO from '../components/SEO';
 
 export default function Contato() {
   const [formData, setFormData] = useState({
@@ -44,7 +45,14 @@ export default function Contato() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <>
+      <SEO 
+        title="Contato - Ecellar Climatização"
+        description="Entre em contato com a Ecellar para orçamentos de climatização de adegas, consultoria técnica e suporte. Atendimento especializado em Porto Alegre."
+        keywords="contato climatização, orçamento adega, consultoria vinhos, suporte técnico, Porto Alegre, refrigeração"
+        url="/contato"
+      />
+      <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
       <section className="relative py-24 bg-wine-800">
         <div className="absolute inset-0 overflow-hidden">
@@ -399,6 +407,7 @@ export default function Contato() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }

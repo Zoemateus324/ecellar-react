@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { Filter, Search, SlidersHorizontal } from 'lucide-react';
 import { ProjectCard } from '../components/ProjectCard';
 import { allProjects } from '../data/projects';
+import SEO from '../components/SEO';
 
 export function Projetos() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -63,7 +64,14 @@ export function Projetos() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <>
+      <SEO 
+        title="Projetos de Adegas Climatizadas | Ecellar Porto Alegre"
+        description="Explore nossa galeria com mais de 3.000 projetos de adegas climatizadas entregues. Adegas residenciais e comerciais personalizadas em Porto Alegre com 28 anos de experiência."
+        keywords="projetos adegas climatizadas, galeria adegas, adegas residenciais Porto Alegre, adegas comerciais, climatização vinhos, projetos personalizados adegas"
+        url="/projetos"
+      />
+      <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
       <section className="relative py-24 bg-wine-800">
         <div className="absolute inset-0 overflow-hidden">
@@ -230,6 +238,7 @@ export function Projetos() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }

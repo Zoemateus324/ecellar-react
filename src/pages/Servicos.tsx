@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Thermometer, Settings, Users, Wrench, MapPin, Star, Shield, Zap } from 'lucide-react';
+import SEO from '../components/SEO';
 
 interface Service {
   id: number;
@@ -96,7 +97,14 @@ export default function Servicos() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <>
+      <SEO 
+        title="Serviços de Climatização de Adegas - Ecellar"
+        description="Serviços completos de climatização para adegas residenciais e comerciais. Projetos personalizados, manutenção e consultoria especializada em Porto Alegre."
+        keywords="climatização adega, projeto adega, manutenção climatização, consultoria vinhos, Porto Alegre, refrigeração vinhos"
+        url="/servicos"
+      />
+      <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
       <section className="relative py-24 bg-wine-800">
         <div className="absolute inset-0 overflow-hidden">
@@ -141,6 +149,13 @@ export default function Servicos() {
       {/* Experiências */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="section-title">Nossos Serviços</h2>
+            <p className="section-subtitle">
+              Soluções completas em climatização para adegas e ambientes especiais.
+            </p>
+          </div>
+          
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredServices.map((service) => (
               <div key={service.id} className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
@@ -358,6 +373,7 @@ export default function Servicos() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }

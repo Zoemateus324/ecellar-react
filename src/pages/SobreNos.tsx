@@ -1,9 +1,17 @@
 import React from 'react';
 import { MapPin, Calendar, Award, Users, Thermometer, Settings } from 'lucide-react';
+import SEO from '../components/SEO';
 
 export default function SobreNos() {
   return (
-    <div className="min-h-screen bg-gray-50">
+    <>
+      <SEO 
+        title="Sobre Nós - Ecellar Climatização"
+        description="Conheça a Ecellar: 28 anos de experiência em climatização de adegas. Mais de 3000 projetos entregues com tecnologia de ponta para conservação de vinhos."
+        keywords="sobre ecellar, climatização adegas, experiência vinhos, tecnologia climatização, conservação vinhos, Porto Alegre"
+        url="/sobre-nos"
+      />
+      <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
       <section className="relative py-24 bg-wine-800">
         <div className="absolute inset-0 overflow-hidden">
@@ -311,6 +319,7 @@ export default function SobreNos() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }

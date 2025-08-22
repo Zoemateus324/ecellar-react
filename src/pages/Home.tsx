@@ -3,13 +3,21 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Award, Thermometer, Shield, HomeIcon, Building2 } from 'lucide-react';
 import { ProjectCard } from '../components/ProjectCard';
 import { projects } from '../data/projects';
+import SEO from '../components/SEO';
 
 export default function Home() {
   // Get featured projects (first 3)
   const featuredProjects = projects.slice(0, 3);
 
   return (
-    <div className="min-h-screen">
+    <>
+      <SEO 
+        title="Ecellar - Climatização de Adegas em Porto Alegre | 28 Anos de Experiência"
+        description="Especialistas em climatização de adegas em Porto Alegre há 28 anos. Projetos personalizados para conservação perfeita de vinhos com tecnologia avançada. Mais de 3.000 projetos entregues."
+        keywords="climatização adegas Porto Alegre, adega climatizada, refrigeração vinhos, projetos personalizados adegas, conservação vinhos, climatização residencial, adegas comerciais, ecellar"
+        url="/"
+      />
+      <div className="min-h-screen">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
@@ -27,9 +35,9 @@ export default function Home() {
             alt="Adega Climatizada eCellar"
             className="w-[275px] h-[75px] object-cover bg-transparent mx-auto"
           />
-          <p className="text-xl md:text-2xl mb-8 font-light">
+          <h1 className="text-xl md:text-2xl mb-8 font-light">
             Especialistas em Climatização de Adegas
-          </p>
+          </h1>
           <p className="text-lg mb-10 max-w-2xl mx-auto opacity-90">
             Há mais de 28 anos criando ambientes perfeitos para conservação de vinhos. 
             Projetos personalizados com tecnologia de ponta e excelência técnica.
@@ -197,6 +205,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }

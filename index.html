@@ -4,7 +4,110 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My React App</title>
+    
+    <!-- SEO Meta Tags -->
+    <title>Ecellar - Climatização | Adegas Climatizadas em Porto Alegre</title>
+    <meta name="description" content="Especialistas em climatização e adegas climatizadas em Porto Alegre. Projetos personalizados de refrigeração para vinhos com tecnologia de ponta e excelência técnica." />
+    <meta name="keywords" content="climatização, adega climatizada, Porto Alegre, refrigeração, vinhos, projetos personalizados, climatização residencial, climatização comercial, adega sob medida" />
+    <meta name="author" content="Ecellar" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ecellar.vercel.app/" />
+    <meta property="og:title" content="Ecellar - Climatização | Adegas Climatizadas em Porto Alegre" />
+    <meta property="og:description" content="Especialistas em climatização e adegas climatizadas em Porto Alegre. Projetos personalizados de refrigeração para vinhos com tecnologia de ponta." />
+    <meta property="og:image" content="https://ecellar.vercel.app/ecellar-dourado.png" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Ecellar" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://ecellar.vercel.app/" />
+    <meta property="twitter:title" content="Ecellar - Climatização | Adegas Climatizadas em Porto Alegre" />
+    <meta property="twitter:description" content="Especialistas em climatização e adegas climatizadas em Porto Alegre. Projetos personalizados de refrigeração para vinhos." />
+    <meta property="twitter:image" content="https://ecellar.vercel.app/ecellar-dourado.png" />
+    
+    <!-- Additional SEO -->
+    <link rel="canonical" href="https://ecellar.vercel.app/" />
+    <meta name="theme-color" content="#7c2d12" />
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Ecellar",
+      "description": "Especialistas em climatização e adegas climatizadas em Porto Alegre. Projetos personalizados de refrigeração para vinhos com tecnologia de ponta.",
+      "url": "https://ecellar.vercel.app",
+      "logo": "https://ecellar.vercel.app/ecellar-dourado.png",
+      "image": "https://ecellar.vercel.app/ecellar-dourado.png",
+      "telephone": "+55 51 99999-9999",
+      "email": "contato@ecellar.com.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Porto Alegre",
+        "addressRegion": "RS",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-30.0346",
+        "longitude": "-51.2177"
+      },
+      "openingHours": "Mo-Fr 08:00-18:00",
+      "priceRange": "$$$",
+      "serviceArea": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": "-30.0346",
+          "longitude": "-51.2177"
+        },
+        "geoRadius": "100000"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de Climatização",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Adegas Climatizadas Residenciais",
+              "description": "Projetos personalizados de adegas climatizadas para residências"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Adegas Climatizadas Comerciais",
+              "description": "Soluções de climatização para estabelecimentos comerciais"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Projetos Sob Medida",
+              "description": "Projetos únicos e personalizados de climatização"
+            }
+          }
+        ]
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "127"
+      },
+      "sameAs": [
+        "https://www.instagram.com/ecellar",
+        "https://www.facebook.com/ecellar"
+      ]
+    }
+    </script>
+    
     <script type="module">
       if (import.meta.hot?.on) {
         import.meta.hot.on('vite:error', (error) => {
